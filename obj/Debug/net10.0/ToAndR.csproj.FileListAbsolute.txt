@@ -203,3 +203,4 @@
 /home/user/VisualStudio/ToAndR/bin/Debug/net10.0/runtimes/win/lib/net9.0/System.Diagnostics.EventLog.dll
 /home/user/VisualStudio/ToAndR/bin/Debug/net10.0/runtimes/win/lib/net9.0/System.Security.Cryptography.Pkcs.dll
 /home/user/VisualStudio/ToAndR/bin/Debug/net10.0/runtimes/win/lib/net9.0/System.Windows.Extensions.dll
+/home/user/VisualStudio/ToAndR/obj/Debug/net10.0/ToAndR.sourcelink.json

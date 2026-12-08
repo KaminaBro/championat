@@ -7,16 +7,29 @@
         x:Class="ToAndR.Views.MainWindow"
         x:DataType="vm:MainViewModel"
         Icon="/Assets/avalonia-logo.ico"
-        Title="ToAndR">
+        Width = "300"
+        Height = "300"
+        Title="Форма входа">
 
     <Design.DataContext>
+
         <!-- This only sets the DataContext for the previewer in an IDE,
              to set the actual DataContext for runtime, set the DataContext property in code (look at App.axaml.cs) -->
         <vm:MainViewModel />
     </Design.DataContext>
 
-    <TextBox Text="{Binding Greeting}"
-             HorizontalAlignment="Center"
-             VerticalAlignment="Center" />
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition/> 
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <TextBox Grid.Row="0" PlaceholderText = "Логин"
+        Margin="10 50" Text="{Binding Login}"/>
+        <TextBox Grid.Row="1" PlaceholderText = "Пароль" Margin="10 50"
+        Text="{Binding Password}" PasswordChar="*"/>
+        <Button HorizontalContentAlignment = "Center" 
+        Grid.Row="2" Content="Вход" HorizontalAlignment = "Center" Width = "150"/>
+    </Grid>
 
 </Window>
